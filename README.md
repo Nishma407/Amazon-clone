@@ -1,6 +1,6 @@
 # Amazon Clone
 
-Simple HTML + CSS clone of an e-commerce layout for practice.
+HTML + CSS clone of an e-commerce layout.
 
 ## Files
 - index.html
